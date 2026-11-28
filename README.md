@@ -11,5 +11,5 @@ Home for DLG4 Geant4 related projects
   [DLG4Units](https://github.com/DSLeonard-coding/DLG4Units)
 
 - Volume Builders demo/template, uses all of the above (bring your own physics):  
-  [DLG4VBDemo](https://github.com/DSLeonard-coding/VBDemo)
+  [DLG4VBDemo](https://github.com/DSLeonard-coding/DLG4VBDemo)
 
